@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: ghcr.io/your-org/my-app:initial # CI will update this tag
+          image: ghcr.io/lowryel/my-app:initial # CI will update this tag
           ports:
             - containerPort: 8080
 
