@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: ghcr.io/lowryel/my-app:3150298b978ca72d1eea5a3ebea643bedfeef840
+          image: ghcr.io/lowryel/my-app:69cd858193146a89c755bc756e3843629db4bdc6
           ports:
             - containerPort: 8080
 
