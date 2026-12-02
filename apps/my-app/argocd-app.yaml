@@ -7,7 +7,7 @@ spec:
   project: default
   source:
     repoURL: https://github.com/lowryel/my-app-config.git
-    targetRevision: argo-flow
+    targetRevision: HEAD
     path: my-app-config/apps/my-app
   destination:
     server: https://default.svc
