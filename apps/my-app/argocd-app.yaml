@@ -2,12 +2,12 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: my-app
-  namespace: argocd
+  namespace: argo
 spec:
   project: default
   source:
-    repoURL: https://github.com
-    targetRevision: main
+    repoURL: https://github.com/lowryel/my-app-config.git
+    targetRevision: argo-flow
     path: my-app-config/apps/my-app
   destination:
     server: https://default.svc
