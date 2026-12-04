@@ -8,9 +8,9 @@ spec:
   source:
     repoURL: https://github.com/lowryel/my-app-config.git
     targetRevision: HEAD
-    path: my-app-config/apps/my-app
+    path: apps/my-app
   destination:
-    server: https://default.svc
+    server: https://kubernetes.default.svc
     namespace: default
   syncPolicy:
     automated:
