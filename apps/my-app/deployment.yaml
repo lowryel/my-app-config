@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: my-app
-          image: ghcr.io/lowryel/my-app:69cd858193146a89c755bc756e3843629db4bdc6
+          image: ghcr.io/lowryel/taskline-backend:latest
           ports:
             - containerPort: 8080
 
